@@ -1,0 +1,33 @@
+{
+  "name": "loadenvvars",
+  "version": "0.1.2",
+  "description": "CLI to list environment variables from ~/.config/loadenvs/variables.yaml",
+  "bin": {
+    "loadenvvars": "dist/index.js"
+  },
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts --help",
+    "prepare": "pnpm run build"
+  },
+  "keywords": [
+    "cli",
+    "env",
+    "yaml",
+    "variables"
+  ],
+  "author": "Alex Parra",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "yaml": "^2.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
